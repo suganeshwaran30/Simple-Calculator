@@ -10,3 +10,6 @@ Simple and functionable design
 HTML
 CSS
 JavaScript
+
+# Try  this calculator for your math calculation here
+https://suganeshwaran30.github.io/Simple-Calculator/
